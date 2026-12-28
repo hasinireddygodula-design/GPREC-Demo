@@ -1,0 +1,22 @@
+h1 {
+    text-align: center;
+    color: darkblue;
+    font-family: Arial;
+}
+.card{
+    width: 300px;
+    height: 400px;
+    padding: 20px;
+    border: 3px solid black;
+    margin: 30px auto;
+    background-color: lightblue;
+    border-radius: 10px;
+    text-align: center;
+}
+.card img {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    border: 3px solid black;
+    object-fit: cover;
+}
